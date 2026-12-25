@@ -115,3 +115,5 @@ rollover（每族只留最新一代），也可手动选 `all` 清空缓存、`p
 bash scripts/build.sh zte_g7615av5 next
 # 可选：BUILD_DIR=/path/to/ZWRT DIY_PLUGINS=common bash scripts/build.sh ...
 ```
+
+<!-- fork for duxingkei33: 触发 workflow 注册（构建 G7715V5） -->
